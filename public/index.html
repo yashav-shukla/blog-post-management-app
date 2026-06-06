@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blog App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT: FORM -->
+  <div class="left">
+    <h3>Create Blog</h3>
+
+    <input id="title" placeholder="Title" />
+    <input id="author" placeholder="Author" />
+    <textarea id="content" placeholder="Content"></textarea>
+
+    <button onclick="createBlog()">Post</button>
+  </div>
+
+  <!-- RIGHT: BLOGS -->
+  <div class="right">
+    <h3>Blogs</h3>
+    <div id="blogs"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
