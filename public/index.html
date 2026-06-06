@@ -6,22 +6,27 @@
 </head>
 <body>
 
+<header>
+  <h1>My Blog Space</h1>
+  <p>Write. Share. Read.</p>
+</header>
+
 <div class="container">
 
-  <!-- LEFT: FORM -->
-  <div class="left">
-    <h3>Create Blog</h3>
+  <!-- CREATE BLOG -->
+  <div class="form">
+    <h2>Create Post</h2>
 
-    <input id="title" placeholder="Title" />
-    <input id="author" placeholder="Author" />
-    <textarea id="content" placeholder="Content"></textarea>
+    <input id="title" placeholder="Blog Title" />
+    <input id="author" placeholder="Author Name" />
+    <textarea id="content" placeholder="Write something amazing..."></textarea>
 
-    <button onclick="createBlog()">Post</button>
+    <button onclick="createBlog()">Publish</button>
   </div>
 
-  <!-- RIGHT: BLOGS -->
-  <div class="right">
-    <h3>Blogs</h3>
+  <!-- BLOG LIST -->
+  <div class="blogs">
+    <h2>Latest Blogs</h2>
     <div id="blogs"></div>
   </div>
 

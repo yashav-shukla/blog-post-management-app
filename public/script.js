@@ -3,13 +3,13 @@ async function loadBlogs() {
     const blogs = await res.json();
   
     document.getElementById("blogs").innerHTML = blogs.map(blog => `
-      <div class="blog">
-        <h4>${blog.title}</h4>
-        <div class="small">By ${blog.author}</div>
+      <div class="blog-card">
+        <h3>${blog.title}</h3>
+        <div class="meta">By ${blog.author}</div>
         <p>${blog.content}</p>
   
-        <div class="comment">
-          <input id="c-${blog.id}" placeholder="Comment" />
+        <div class="comment-box">
+          <input id="c-${blog.id}" placeholder="Write comment..." />
           <button onclick="addComment(${blog.id})">Post</button>
         </div>
   
@@ -56,7 +56,7 @@ async function loadBlogs() {
     const comments = await res.json();
   
     document.getElementById(`comments-${blog.id}`).innerHTML =
-      comments.map(c => `<p>• ${c.text}</p>`).join("");
+      comments.map(c => `<div class="comment">💬 ${c.text}</div>`).join("");
   }
   
   loadBlogs();

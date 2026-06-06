@@ -1,67 +1,103 @@
 body {
     margin: 0;
-    font-family: Arial;
+    font-family: 'Arial';
+    background: #f4f6fb;
   }
   
-  /* MAIN LAYOUT */
+  /* HEADER */
+  header {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    color: white;
+  }
+  
+  header h1 {
+    margin: 0;
+  }
+  
+  /* LAYOUT */
   .container {
     display: flex;
-    min-height: 100vh;
+    gap: 20px;
+    padding: 20px;
   }
   
-  /* LEFT SIDE */
-  .left {
+  /* FORM */
+  .form {
     width: 30%;
-    padding: 10px;
-    border-right: 1px solid #ccc;
-    box-sizing: border-box;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
   }
   
-  .left input,
-  .left textarea {
+  .form input,
+  .form textarea {
     width: 100%;
-    margin: 5px 0;
-    padding: 8px;
-    box-sizing: border-box;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
   }
   
-  .left textarea {
-    height: 100px;
+  .form textarea {
+    height: 120px;
   }
   
-  .left button {
+  .form button {
     width: 100%;
-    padding: 8px;
-    margin-top: 5px;
-    cursor: pointer;
-  }
-  
-  /* RIGHT SIDE */
-  .right {
-    width: 70%;
     padding: 10px;
-    box-sizing: border-box;
-  }
-  
-  .blog {
-    border: 1px solid #ccc;
-    padding: 10px;
-    margin-bottom: 10px;
-  }
-  
-  .comment input {
-    width: 70%;
-    padding: 5px;
-  }
-  
-  .comment button {
-    padding: 5px;
+    border: none;
+    background: #4f46e5;
+    color: white;
     cursor: pointer;
+    border-radius: 8px;
   }
   
-  .small {
+  /* BLOGS */
+  .blogs {
+    width: 70%;
+  }
+  
+  .blog-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  }
+  
+  .blog-card h3 {
+    margin: 0;
+    color: #333;
+  }
+  
+  .meta {
     font-size: 12px;
     color: gray;
+  }
+  
+  .comment-box input {
+    width: 70%;
+    padding: 6px;
+  }
+  
+  .comment-box button {
+    padding: 6px 10px;
+    border: none;
+    background: #06b6d4;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .comment {
+    background: #f1f5f9;
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 13px;
   }
   
   /* RESPONSIVE */
@@ -70,7 +106,7 @@ body {
       flex-direction: column;
     }
   
-    .left, .right {
+    .form, .blogs {
       width: 100%;
     }
   }
